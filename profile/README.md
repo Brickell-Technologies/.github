@@ -18,6 +18,7 @@ We look for vulnerabilities in widely used open-source software, report them pri
 
 | CVE | Project | Severity | Write-up |
 |---|---|---|---|
+| CVE-2026-160887 | Pangolin | Critical | [Five-second rule: cross-resource session reuse in Pangolin](https://brickell-tech.com/blog/pangolin-session-cache-cross-resource-bypass-cve-2026-160887) |
 | CVE-2026-122311 | Kyverno | Critical | [A namespaced Kyverno policy could take over the cluster](https://brickell-tech.com/blog/kyverno-namespaced-cel-policy-path-traversal-cve-2026-122311) |
 | GHSA-rcxf-p9vr-pqpq (no CVE yet) | Liqo | Critical | [Plus one: extra Kubernetes groups in Liqo peering certificates](https://brickell-tech.com/blog/liqo-csr-extra-groups-ghsa-rcxf-p9vr-pqpq) |
 | GHSA-w92q-9g55-f4r2 (no CVE yet) | Pangolin | High | [Double booked: two Pangolin organizations, one hostname](https://brickell-tech.com/blog/pangolin-cross-org-hostname-collision-ghsa-w92q-9g55-f4r2) |
