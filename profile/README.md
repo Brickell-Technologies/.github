@@ -47,6 +47,11 @@ We also write for the people buying security work:
 
 We cover security news too:
 
+- [NemesIIS (CVE-2026-142748): What to Patch, Check and Rotate on IIS Servers](https://brickell-tech.com/blog/nemesiis-iis-aspnet-rce-cve-2026-142748)
+- [Java4Shell (CVE-2026-114938): Check the JDK, Then Check the CPU](https://brickell-tech.com/blog/java4shell-openjdk-base64-rce-cve-2026-114938)
+- [NGINX2Root (CVE-2026-123007): Which nginx Configurations Are Exposed](https://brickell-tech.com/blog/nginx2root-cve-2026-123007-nginx-rce)
+- [PHP2Shell (CVE-2026-109618): The October Patch Wasn't the Last One](https://brickell-tech.com/blog/php2shell-cve-2026-109618-patch-again)
+- [The December Crypto Warnings: What's Confirmed and What to Test](https://brickell-tech.com/blog/post-quantum-cryptography-warnings-how-to-test-december-2026)
 - [Under three hours: ARTEX and the past month in security](https://brickell-tech.com/blog/artex-ai-attack-framework-fbi-warning-november-2026)
 
 Everything we publish is on the [Brickell Technologies blog](https://brickell-tech.com/blog).
